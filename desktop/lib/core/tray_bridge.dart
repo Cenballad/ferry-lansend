@@ -15,7 +15,7 @@ class TrayBridge {
 
   static final TrayBridge instance = TrayBridge._();
 
-  static const _channel = MethodChannel('shiguang/tray');
+  static const _channel = MethodChannel('Ferry/tray');
 
   /// 用户在托盘菜单点了「可被发现」。
   Stream<void> get onToggleDiscoverable => _toggleController.stream;

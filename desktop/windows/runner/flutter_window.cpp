@@ -11,7 +11,7 @@
 namespace {
 
 // Dart 侧控制托盘用的通道。
-constexpr const char* kTrayChannel = "shiguang/tray";
+constexpr const char* kTrayChannel = "Ferry/tray";
 
 }  // namespace
 

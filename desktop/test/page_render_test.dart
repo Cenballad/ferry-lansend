@@ -2,13 +2,13 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
-import 'package:shiguang_desktop/core/sender.dart';
-import 'package:shiguang_desktop/ui/peer_request.dart';
-import 'package:shiguang_desktop/ui/receive_page.dart';
-import 'package:shiguang_desktop/ui/send_page.dart';
-import 'package:shiguang_desktop/ui/theme.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/core/sender.dart';
+import 'package:Ferry_desktop/ui/peer_request.dart';
+import 'package:Ferry_desktop/ui/receive_page.dart';
+import 'package:Ferry_desktop/ui/send_page.dart';
+import 'package:Ferry_desktop/ui/theme.dart';
 
 /// 页面渲染测试。
 ///
@@ -131,7 +131,7 @@ void main() {
 /// 测试用的临时目录，避免碰到用户真实的下载文件夹。
 class _TempDirs extends AppDirs {
   _TempDirs() {
-    _root = Directory.systemTemp.createTempSync('shiguang_test_');
+    _root = Directory.systemTemp.createTempSync('Ferry_test_');
   }
 
   late Directory _root;

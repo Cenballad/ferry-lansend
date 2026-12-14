@@ -3,11 +3,11 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
-import 'package:shiguang_desktop/core/sender.dart';
-import 'package:shiguang_desktop/ui/shell.dart';
-import 'package:shiguang_desktop/ui/theme.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/core/sender.dart';
+import 'package:Ferry_desktop/ui/shell.dart';
+import 'package:Ferry_desktop/ui/theme.dart';
 
 /// 窄窗口不能把界面挤崩。
 ///
@@ -26,7 +26,7 @@ void main() {
   late Directory tmp;
 
   setUp(() {
-    tmp = Directory.systemTemp.createTempSync('shiguang_narrow_');
+    tmp = Directory.systemTemp.createTempSync('Ferry_narrow_');
     DesktopPaths.debugBaseOverride = tmp.path;
     final dirs = DesktopDirs();
     SendEngine.instance = SendEngine(dirs: dirs);

@@ -39,21 +39,21 @@ Future<void> main() async {
   // 点 X 不退出，改成藏进托盘（托盘不可用时自动退回正常关闭）。
   await installCloseToTray();
 
-  runApp(const ShiguangDesktopApp());
+  runApp(const FerryDesktopApp());
 }
 
 /// 持有全局的「可被发现」控制器。
 ///
 /// 与手机端的差别：**没有前台判定**。窗口关掉只是藏进托盘，
 /// 进程和 Dart 引擎都还活着，监听也继续跑，所以只要开关开着就一直可被发现。
-class ShiguangDesktopApp extends StatefulWidget {
-  const ShiguangDesktopApp({super.key});
+class FerryDesktopApp extends StatefulWidget {
+  const FerryDesktopApp({super.key});
 
   @override
-  State<ShiguangDesktopApp> createState() => _ShiguangDesktopAppState();
+  State<FerryDesktopApp> createState() => _FerryDesktopAppState();
 }
 
-class _ShiguangDesktopAppState extends State<ShiguangDesktopApp> {
+class _FerryDesktopAppState extends State<FerryDesktopApp> {
   late final Discoverability _discoverability;
   StreamSubscription<void>? _trayToggleSub;
   bool _ready = false;

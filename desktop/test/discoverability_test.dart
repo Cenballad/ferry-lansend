@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:shiguang_desktop/core/discoverability.dart';
+import 'package:Ferry_desktop/core/discoverability.dart';
 
 /// 电脑端的「可被发现」状态机。
 ///

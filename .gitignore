@@ -43,3 +43,6 @@ desktop.ini
 *.hprof
 *.lock.android
 /desktop/out/
+
+# Release 上传用的本地暂存目录
+/.release/

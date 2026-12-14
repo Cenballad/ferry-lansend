@@ -4,10 +4,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
-import 'package:shiguang_desktop/ui/receive_page.dart';
-import 'package:shiguang_desktop/ui/theme.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/ui/receive_page.dart';
+import 'package:Ferry_desktop/ui/theme.dart';
 
 /// 接收引擎的"寿命"归谁管（电脑端）。
 ///
@@ -25,7 +25,7 @@ void main() {
   late Directory root;
 
   setUp(() {
-    root = Directory.systemTemp.createTempSync('shiguang_life_');
+    root = Directory.systemTemp.createTempSync('Ferry_life_');
   });
 
   tearDown(() {

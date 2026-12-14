@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:shiguang_desktop/core/discoverability.dart';
-import 'package:shiguang_desktop/ui/shell.dart';
-import 'package:shiguang_desktop/ui/theme.dart';
+import 'package:Ferry_desktop/core/discoverability.dart';
+import 'package:Ferry_desktop/ui/shell.dart';
+import 'package:Ferry_desktop/ui/theme.dart';
 
 /// 首页在默认窗口尺寸下应当**不需要滚动**就能看全。
 ///

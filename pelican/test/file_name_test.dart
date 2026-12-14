@@ -21,7 +21,7 @@ void main() {
   late Directory tmp;
 
   setUp(() {
-    tmp = Directory.systemTemp.createTempSync('shiguang_name_');
+    tmp = Directory.systemTemp.createTempSync('Ferry_name_');
     final dirs = _TempDirs(tmp.path);
     SendEngine.instance = SendEngine(dirs: dirs);
     ReceiveEngine.instance = ReceiveEngine(dirs: dirs);

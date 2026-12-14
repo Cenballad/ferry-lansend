@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:shiguang_desktop/core/net_links.dart';
-import 'package:shiguang_desktop/core/prefs.dart';
+import 'package:Ferry_desktop/core/net_links.dart';
+import 'package:Ferry_desktop/core/prefs.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// 覆盖「手动输入 IP」与「上次的设备」两条兜底路径。

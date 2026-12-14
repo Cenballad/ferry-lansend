@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:shiguang_desktop/core/discoverability.dart';
-import 'package:shiguang_desktop/ui/discoverability_card.dart';
-import 'package:shiguang_desktop/ui/theme.dart';
+import 'package:Ferry_desktop/core/discoverability.dart';
+import 'package:Ferry_desktop/ui/discoverability_card.dart';
+import 'package:Ferry_desktop/ui/theme.dart';
 
 /// 「可被发现」卡片的布局与交互。
 void main() {

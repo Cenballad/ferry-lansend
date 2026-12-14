@@ -4,11 +4,11 @@ import 'dart:ui' show PointerDeviceKind;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
-import 'package:shiguang_desktop/core/sender.dart';
-import 'package:shiguang_desktop/ui/send_page.dart';
-import 'package:shiguang_desktop/ui/theme.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/core/sender.dart';
+import 'package:Ferry_desktop/ui/send_page.dart';
+import 'package:Ferry_desktop/ui/theme.dart';
 
 /// 发送页空状态的交互范围。
 ///
@@ -26,7 +26,7 @@ void main() {
   late Directory tmp;
 
   setUp(() {
-    tmp = Directory.systemTemp.createTempSync('shiguang_drop_');
+    tmp = Directory.systemTemp.createTempSync('Ferry_drop_');
     final dirs = _TempDirs(tmp.path);
     SendEngine.instance = SendEngine(dirs: dirs);
     ReceiveEngine.instance = ReceiveEngine(dirs: dirs);

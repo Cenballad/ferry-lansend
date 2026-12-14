@@ -4,9 +4,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/prefs.dart';
-import 'package:shiguang_desktop/ui/shell.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/prefs.dart';
+import 'package:Ferry_desktop/ui/shell.dart';
 
 /// 首页防火墙提示的「知道」行为。
 ///
@@ -26,7 +26,7 @@ void main() {
   late Directory tmp;
 
   setUp(() {
-    tmp = Directory.systemTemp.createTempSync('shiguang_prefs_');
+    tmp = Directory.systemTemp.createTempSync('Ferry_prefs_');
     // 把配置根指到临时目录，并清掉跨测试存活的静态状态。
     // 不加这两步的话，前面跑过的 save_path 系列测试会把 debugBaseOverride
     // 留在别处，这里的 FirewallTip 就去读真实用户配置了。

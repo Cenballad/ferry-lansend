@@ -3,9 +3,9 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
-import 'package:shiguang_desktop/core/sender.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/core/sender.dart';
 
 /// 发送记录不能变成"下次还会再发一遍"。
 ///
@@ -20,7 +20,7 @@ void main() {
   late Directory tmp;
 
   setUp(() {
-    tmp = Directory.systemTemp.createTempSync('shiguang_resend_');
+    tmp = Directory.systemTemp.createTempSync('Ferry_resend_');
     DesktopPaths.debugBaseOverride = tmp.path;
     final dirs = DesktopDirs();
     SendEngine.instance = SendEngine(dirs: dirs);

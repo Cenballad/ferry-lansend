@@ -4,7 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
 
 /// 端到端确认「更改路径」这条链路真的通。
 ///
@@ -14,7 +14,7 @@ void main() {
   late Directory tmp;
 
   setUp(() {
-    tmp = Directory.systemTemp.createTempSync('shiguang_e2e_');
+    tmp = Directory.systemTemp.createTempSync('Ferry_e2e_');
     DesktopPaths.debugBaseOverride = tmp.path;
     // 共享的路径选择是跨测试存活的静态状态，必须每个测试都清掉，
     // 否则前一个用例设的目录会泄漏进来，让后面的断言在错误的起点上跑。

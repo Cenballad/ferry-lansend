@@ -2,11 +2,11 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/discovery.dart';
-import 'package:shiguang_desktop/core/protocol.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
-import 'package:shiguang_desktop/core/sender.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/discovery.dart';
+import 'package:Ferry_desktop/core/protocol.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/core/sender.dart';
 
 /// 端到端联调：在本机跑一个真实的接收端和一个真实的发送端，
 /// 走完整的握手 + 传输 + 落盘流程。
@@ -14,7 +14,7 @@ import 'package:shiguang_desktop/core/sender.dart';
 /// 这比截图有价值得多——它能证明协议在 Windows 的 dart:io 上真的能跑通，
 /// 而界面只是外壳。桌面端最容易出问题的恰恰是这一层。
 Future<void> main() async {
-  final root = Directory.systemTemp.createTempSync('shiguang_e2e_');
+  final root = Directory.systemTemp.createTempSync('Ferry_e2e_');
   final dirs = _Dirs(root);
 
   // 接收端绑定一个随机高位端口，避免和真实运行的实例抢 47821。

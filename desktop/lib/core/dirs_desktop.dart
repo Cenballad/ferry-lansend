@@ -13,7 +13,7 @@ const String kPrefsSaveRootKey = 'saveRoot';
 /// 桌面端的固定路径。
 ///
 /// **配置目录必须和接收目录分开**：接收目录现在可以由用户改，
-/// 如果配置还存在接收目录里（早先就是 `.shiguang/prefs.json`），
+/// 如果配置还存在接收目录里（早先就是 `.Ferry/prefs.json`），
 /// 一旦用户改了路径，下次启动就会去新目录找配置——找不到，
 /// 然后退回默认路径，用户改的设置等于白改。
 class DesktopPaths {
@@ -213,7 +213,7 @@ class DesktopDirs extends AppDirs {
     // 索引和暂存放在接收目录下的隐藏子目录里，用户不会误删一半，
     // 也不会污染主列表。
     final root = await rootDir();
-    final dir = Directory(p.join(root.path, '.shiguang'));
+    final dir = Directory(p.join(root.path, '.Ferry'));
     if (!await dir.exists()) await dir.create(recursive: true);
     return dir;
   }

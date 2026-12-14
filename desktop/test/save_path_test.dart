@@ -4,7 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
 
 /// 自定义保存路径。
 ///
@@ -19,7 +19,7 @@ void main() {
   late Directory configRoot;
 
   setUp(() {
-    tmp = Directory.systemTemp.createTempSync('shiguang_paths_');
+    tmp = Directory.systemTemp.createTempSync('Ferry_paths_');
     configRoot = Directory(p.join(tmp.path, 'config'))..createSync();
     // 把配置根指到临时目录，别碰真实的 %APPDATA%\Ferry。
     DesktopPaths.debugBaseOverride = configRoot.path;
@@ -33,7 +33,7 @@ void main() {
   File prefsFile() => File(p.join(configRoot.path, 'prefs.json'));
 
   test('配置目录独立于接收目录', () {
-    // 回归防线：早先 prefs.json 存在 <接收目录>/.shiguang 下，
+    // 回归防线：早先 prefs.json 存在 <接收目录>/.Ferry 下，
     // 用户一改接收目录，配置就找不到了，改的路径等于白改。
     expect(DesktopPaths.appFolder, 'Ferry');
     expect(kPrefsSaveRootKey, 'saveRoot');

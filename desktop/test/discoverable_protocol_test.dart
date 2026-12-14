@@ -5,10 +5,10 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/protocol.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
-import 'package:shiguang_desktop/core/sender.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/protocol.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/core/sender.dart';
 
 /// 「可被发现」开关的**协议级**验证（电脑端）。
 ///
@@ -25,7 +25,7 @@ void main() {
   var udpPort = 48310;
 
   setUp(() async {
-    root = await Directory.systemTemp.createTemp('shiguang_disc_');
+    root = await Directory.systemTemp.createTemp('Ferry_disc_');
     tcpPort += 2;
     udpPort += 2;
 

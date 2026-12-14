@@ -3,9 +3,9 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/discovery.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/discovery.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
 
 /// 「在发送界面扫到自己」的回归测试（电脑端）。
 ///
@@ -28,7 +28,7 @@ void main() {
   var udpPort = 48550;
 
   setUp(() async {
-    root = await Directory.systemTemp.createTemp('shiguang_self_');
+    root = await Directory.systemTemp.createTemp('Ferry_self_');
     tcpPort += 2;
     udpPort += 2;
 

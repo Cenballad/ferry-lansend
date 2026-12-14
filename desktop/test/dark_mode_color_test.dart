@@ -2,14 +2,14 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/core/receiver.dart';
-import 'package:shiguang_desktop/core/sender.dart';
-import 'package:shiguang_desktop/ui/peer_request.dart';
-import 'package:shiguang_desktop/ui/receive_page.dart';
-import 'package:shiguang_desktop/ui/send_page.dart';
-import 'package:shiguang_desktop/ui/shell.dart';
-import 'package:shiguang_desktop/ui/theme.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/core/receiver.dart';
+import 'package:Ferry_desktop/core/sender.dart';
+import 'package:Ferry_desktop/ui/peer_request.dart';
+import 'package:Ferry_desktop/ui/receive_page.dart';
+import 'package:Ferry_desktop/ui/send_page.dart';
+import 'package:Ferry_desktop/ui/shell.dart';
+import 'package:Ferry_desktop/ui/theme.dart';
 
 /// 深色模式下的"残留浅色"审计。
 ///
@@ -209,7 +209,7 @@ void main() {
 
 class _TempDirs extends AppDirs {
   _TempDirs() {
-    _root = Directory.systemTemp.createTempSync('shiguang_dark_');
+    _root = Directory.systemTemp.createTempSync('Ferry_dark_');
   }
 
   late Directory _root;

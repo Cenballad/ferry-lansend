@@ -81,7 +81,7 @@ void main() {
 
 class _TempDirs extends AppDirs {
   _TempDirs() {
-    _root = Directory.systemTemp.createTempSync('shiguang_send_');
+    _root = Directory.systemTemp.createTempSync('Ferry_send_');
   }
 
   late Directory _root;

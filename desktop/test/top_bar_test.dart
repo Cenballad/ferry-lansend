@@ -3,9 +3,9 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:shiguang_desktop/core/dirs_desktop.dart';
-import 'package:shiguang_desktop/ui/shell.dart';
-import 'package:shiguang_desktop/ui/theme.dart';
+import 'package:Ferry_desktop/core/dirs_desktop.dart';
+import 'package:Ferry_desktop/ui/shell.dart';
+import 'package:Ferry_desktop/ui/theme.dart';
 
 /// 顶部栏右端的「文件保存路径」必须真正贴到窗口右边。
 ///
@@ -21,7 +21,7 @@ void main() {
   late Directory tmp;
 
   setUp(() {
-    tmp = Directory.systemTemp.createTempSync('shiguang_topbar_');
+    tmp = Directory.systemTemp.createTempSync('Ferry_topbar_');
     DesktopPaths.debugBaseOverride = tmp.path;
     DesktopDirs.debugResetForTest();
   });
