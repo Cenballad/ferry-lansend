@@ -1,0 +1,44 @@
+name: ferry
+description: "Ferry：局域网内两台设备直连互传原图 / 原视频，不经过任何服务器。"
+publish_to: 'none'
+
+version: 1.0.0+30
+
+environment:
+  # Flutter 3.47（Dart 3.13）满足该约束。
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ---- 传输 ----
+  # 直接用 dart:io 的 socket 传文件，所以这里没有任何网络框架依赖。
+  crypto:          # 分块校验用的 SHA-256
+  path:            # 路径拼接统一走它，避免各平台分隔符不一致
+
+  # ---- 选文件 / 存文件 ----
+  # 不用 image_picker：它会把照片转码后交出来，拿不到原始文件。
+  # 统一走 file_picker，再按扩展名区分图片 / 视频 / 其它。
+  file_picker: ^13.1.0
+  # 用 pub.dev 官方版：本仓库只面向 Android / Windows。
+  path_provider: ^2.1.5
+  # 固定 2.x：3.x 把相册权限 API 改名了（hasAccess → hasAccess?），代码按 2.3 写的。
+  gal: ^2.3.3        # 把收到的图片 / 视频写进系统相册
+  video_player:    # 发送前的视频首帧预览
+
+  # ---- 配对 / 识别 ----
+  qr_flutter:      # 本机生成配对二维码
+  mobile_scanner:  # 扫描对方的二维码
+  device_info_plus: ^13.3.0  # 取品牌 + 型号，拼出"对方看到的名字"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  test: ^1.30.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/app_icon.png

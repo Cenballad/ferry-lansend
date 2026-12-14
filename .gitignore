@@ -1,0 +1,45 @@
+# ---- 凭据与签名材料：绝对不能进版本库 ----
+signing/
+**/key.properties
+*.p12
+*.p7b
+*.cer
+*.csr
+*.jks
+*.keystore
+备份说明-*.md
+
+# ---- 构建产物 / 依赖 / 缓存 ----
+artifacts/
+build/
+**/build/
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/.gradle/
+android/.gradle/
+*.apk
+*.hap
+*.app
+*.exe
+*.msix
+*.zip
+*.log
+
+# ---- IDE / 系统 ----
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 本地环境配置（每台机器不同） ----
+**/local.properties
+
+# 开发过程中的临时产物
+*.hprof
+*.lock.android
+/desktop/out/

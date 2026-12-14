@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  自适应图标（Android 8.0+）。
+
+  没有这个文件时，系统会把普通的方形 PNG 硬塞进圆形/圆角遮罩，
+  结果图案四周被裁掉一圈，或者被自动加一圈白边。
+
+  这里分两层：
+    * background 用纯白，和应用自身的白底保持一致；
+    * foreground 是已经缩到 62% 并居中的图案，落在安全区内。
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+    <monochrome android:drawable="@mipmap/ic_launcher_foreground" />
+</adaptive-icon>
